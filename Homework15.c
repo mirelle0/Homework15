@@ -8,7 +8,7 @@ int main()
     setlocale(LC_ALL, "Russian");
     char str[N];
     int i, sum = 0;
-    printf("Введите текст: ");
+    printf("Р’РІРµРґРёС‚Рµ С‚РµРєСЃС‚: ");
     fgets(str, N, stdin);
     for (i = 0; str[i] != '\0'; i++)
     {
@@ -17,6 +17,6 @@ int main()
             sum += str[i] - '0';
         }
     }
-    printf("Сумма всех цифр: %d\n", sum);
+    printf("РЎСѓРјРјР° РІСЃРµС… С†РёС„СЂ: %d\n", sum);
     return 0;
 }
